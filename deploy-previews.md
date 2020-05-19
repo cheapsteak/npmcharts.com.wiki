@@ -5,3 +5,5 @@ Will run into `AttributeError: module ‘acme.challenges’ has no attribute ‘
 > remove the package installed with apt: sudo apt remove python3-certbot-nginx and installing with pip: sudo pip3 install certbot-nginx
 
 https://community.letsencrypt.org/t/attributeerror-module-acme-challenges-has-no-attribute-tlssni01/122252
+
+https://github.com/certbot/certbot/issues/7951
